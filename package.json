@@ -1,0 +1,21 @@
+{
+  "name": "playwright-e2e-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E Test with AI Capabilities incl MCP",
+  "keywords": [
+    "playwright"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "playwight, playwrgiht-mcp"
+  },
+  "license": "ISC",
+  "author": "saranya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
